@@ -1,0 +1,5 @@
+## Python
+Our software environment is built using Anaconda as described in [Installation, setup, and support](https://github.com/BostonUniversitySeniorDesign/NanoView_G33/wiki/Installation-Setup-and-Support).  This setup uses [condaConfig.yml](build/condaConfig.yml) to get the tools required to run the python code, and their correct versions resolving dependencies for you.  If you need version numbers for any of the tools we are using, they should be clear in that YAML file.
+
+## .NET
+In order to continue development on the frontend of the NanoPack application, it is recommended that you install Visual Studio 2022, along with the .NET 5.0 framework. This is installed along with Visual Studio. In order to make any changes to the design of the application, please open the files in designer view. To add or change functionality, use code view. 
